@@ -1,3 +1,4 @@
+import { GiDaisy } from "react-icons/gi"; 
 import { RiCustomerServiceFill } from "react-icons/ri"; 
 import { AiOutlineUnorderedList } from "react-icons/ai"; 
 import { MdFastfood, MdSpaceDashboard } from "react-icons/md"; 
@@ -44,6 +45,11 @@ export default function Sidebar() {
 	                    <NavLink id="menu-4" to="/products" className={menuClass}>
                             <MdFastfood className="mr-4 text-xl"/>
                             Products</NavLink>
+	                  </li>
+                      <li>
+	                    <NavLink id="menu-5" to="/daisyui" className={menuClass}>
+                            <GiDaisy className="mr-4 text-xl"/>
+                            DaisyUI</NavLink>
 	                  </li>
                 </ul>
             </div>

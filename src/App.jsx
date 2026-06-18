@@ -16,6 +16,7 @@ const Orders = React.lazy(() => import("./pages/Orders"));
 const Dashboard = React.lazy(() => import("./pages/Dashboard"));
 const Products = React.lazy(() => import("./pages/Products"));
 const ProductDetail = React.lazy(() => import("./pages/ProductDetail"));
+const Daisyui = React.lazy(() => import("./pages/Daisyui"));
 const Login = React.lazy(() => import("./pages/auth/Login"));
 const Register = React.lazy(() => import("./pages/auth/Register"));
 const LandingPage = React.lazy(() => import("./pages/guest/LandingPage")); // Tambahkan ini
@@ -37,6 +38,7 @@ function App() {
           <Route path="/products/:id" element={<ProductDetail />} />
           <Route path="/customers" element={<Customers />} />
           <Route path="/orders" element={<Orders />} />
+          <Route path="/daisyui" element={<Daisyui />} />
         </Route>
 
         {/* 3. AUTH LAYOUT (Login & Register) */}
